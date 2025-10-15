@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digimonpedia</title>
+  <link rel="stylesheet" href="style/estilo.css" />
+</head>
+<body>
+  <header>
+    <h1>Digimonpedia</h1>
+    <p>Explore os Digimons e descubra seus poderes!</p>
+  </header>
+
+  <main id="digimon-container"></main>
+
+  <!-- Modal de detalhes -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="close-btn">&times;</span>
+      <h2 id="digimon-name"></h2>
+      <img id="digimon-img" alt="Imagem do Digimon">
+      <p><strong>Nível:</strong> <span id="digimon-level"></span></p>
+    </div>
+  </div>
+
+  <script src="script/script.js"></script>
+</body>
+</html>
